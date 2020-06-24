@@ -18,3 +18,5 @@ https://www.rijksmuseum.nl/en/styleguide
 ## Contact informatie
 wouter@q42.nl 
 lisa@q42.nl
+
+## [Gezamenlijke debriefing](https://docs.google.com/presentation/d/1rhxgCs-4tJe0IvmQbdUTolULDeQaAlo0ushD4pV00qE/edit?usp=sharing)
