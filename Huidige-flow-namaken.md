@@ -8,3 +8,11 @@ expositions.json dit bestand bevat informatie over de rondleidingen zelf.
 
 Dus we gebruiken altijd het id(code) om informatie te krijgen over het bepaalde object die we zoeken.
 [de Data](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/tree/master/data)
+
+# Rijksmuseum
+## Ticket samenstelling
+![Ticket selectie](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/blob/master/src/assets/wiki-images/original/ticket_opties.png?raw=true)
+## Extra opties
+![Extra opties](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/blob/master/src/assets/wiki-images/original/extra_opties.png?=200)
+### Extra opties ingevuld
+![Extra opties ingevuld](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/blob/master/src/assets/wiki-images/original/extra_opties_ingevuld.png?raw=true)
