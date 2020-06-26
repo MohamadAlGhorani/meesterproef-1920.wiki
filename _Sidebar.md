@@ -5,7 +5,6 @@
 * [Huidige flow namaken en data koppelen](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Huidige-flow-namaken-en-data-koppelen)
 * [Ideeén en schetsen](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Ideeen-en-schetsen)
 * [Code review 1](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Code-review-1)
-* [Design review 1](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Design-review-1)
 * [Datepicker](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Datepicker)
 * [Code review 2](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Code-review-2)
 * [Design review 2](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Design-review-2)
