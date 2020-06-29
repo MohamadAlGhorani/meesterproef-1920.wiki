@@ -1,6 +1,5 @@
 * [Home](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki)
 * [Debriefing](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Debriefing)
-* [Gezamenlijke debriefing](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Gezamenlijke-debriefing)
 * [Leerdoelen van deze project](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Leerdoelen-van-deze-project)
 * [Huidige flow namaken en data koppelen](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Huidige-flow-namaken-en-data-koppelen)
 * [Ideeén en schetsen](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Ideeen-en-schetsen)
