@@ -1,1 +1,1 @@
-Welcome to the meesterproef-1920 Product biografie van Mohamad Al Ghorani!
+Welcome to the meesterproef-1920 Product Biografie van Mohamad Al Ghorani!
