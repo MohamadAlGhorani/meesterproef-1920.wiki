@@ -1,4 +1,4 @@
-* [Home](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki)
+* [Product Biografie](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Product-Biografie)
 ## week 1
 * [Debriefing](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Debriefing)
 * [Leerdoelen van deze project](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Leerdoelen-van-deze-project)
