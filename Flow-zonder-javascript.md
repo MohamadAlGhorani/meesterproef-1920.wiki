@@ -131,6 +131,8 @@ function getExpoTime(expoID, ticketCount, monthNumber, day){
 }
 ```
 
+[Video van de flow zonder javascript](https://drive.google.com/file/d/1dV3IDxs-gg50V2rfQWg4o9a91VITOYM-/view?usp=sharing)
+
 
 
 
