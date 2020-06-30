@@ -5,6 +5,7 @@
 * [Huidige flow namaken en data koppelen](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Huidige-flow-namaken-en-data-koppelen)
 ## week 2
 * [Ideeén en schetsen](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Ideeen-en-schetsen)
+* [Nieuwe flow](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Nieuwe-flow)
 * [Code review 1](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Code-review-1)
 * [Datepicker](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Datepicker)
 ## week 3
