@@ -1,4 +1,4 @@
-Welcome to the meesterproef-1920 Product Biografie van Mohamad Al Ghorani!
+welkom in de meesterproef-1920 Product Biografie van Mohamad Al Ghorani!
 
 ## week 1
 * [Debriefing](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Debriefing)
