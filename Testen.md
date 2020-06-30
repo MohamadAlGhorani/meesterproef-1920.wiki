@@ -27,3 +27,5 @@ Jesse kon super snel een ticket bestellen hij was heel blij met onze product en 
 We hebben zeker een paar feedback gekregen maar niet zoals bij de eerste twee tests.
 
 <img width="471" alt="Screenshot 2020-06-30 at 14 40 37" src="https://user-images.githubusercontent.com/45425087/86127189-cc859000-badf-11ea-9406-dae8ae9ca46e.png">
+
+[Getypte feedback van de testen vind je hier](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/tree/master/documentation/test1)
