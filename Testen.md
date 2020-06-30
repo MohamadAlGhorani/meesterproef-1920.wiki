@@ -1,5 +1,7 @@
 In dit project hebben we 3 keer met 3 verschillende blinden getest. Daarnaast hebben we ook feedback van onze vrienden en familie gekregen.
 
+De testen waren op afstand dus online. We hebben google meets om de testen te organiseren. We hebben google meets gekozen omdat het toegankelijk is voor mensen met screanreader en onze testpersonen gebruiken allemaal screanreader. De testen waren ook opgenomen.
+
 Ik ga hierover hebben over de testen met de 3 testpersonen die blind zijn elke persoon blindsituatie verschilt dan de andere daarom was het heel interssant om te zien hoe het ook per persoon verschilt.
 
 ### De eerste test
