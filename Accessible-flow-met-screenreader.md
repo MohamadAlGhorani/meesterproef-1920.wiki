@@ -39,3 +39,4 @@ Dus op deze manier elke keer dat je de aantal ticket verandert hebt krijg je te 
 aria-current="page"
 je kan deze gebruiken op de links ```<a>``` zodat je aan de gebruiker aangeeft waar hij is als hij in de navigatie aan het navigeren is. 
 
+[Link naar een video met screenreader eindresultaat](https://drive.google.com/file/d/1Z6afRlBM9eTW78nkv96u-ky9IYICOvkd/view?usp=sharing)
