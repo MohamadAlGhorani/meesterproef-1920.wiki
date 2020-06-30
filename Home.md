@@ -22,6 +22,12 @@ Een paar dingen waar ik verantwoordelijk voor was:
 * Testen en bugs vinden.
 * 📝 Onderzoeken naar verschillende oplossingen.
 
+## Proces en planing
+
+Voor onze samenwerking hebben we gewerkt met Github issues op deze manier wordt het inzichtelijk voor iedereen wat er nog gebouwd en opgelost moet worden. We hebben daarnaast de mogelijk oplossing in comments neergezet zodat de gene die het issue gaat pakken weet wat er gemaakt moet zijn of wat er al geprobeerd is. We hadden elke dag contact op Discord en gingen we samen denken en coderen. Ik vond het een heel prettige ervaring. Bovendien hadden we feedback momenten met de opdrachtgever elke week. Deze werden op Google-meets georganiseerd. Deze momenten hebben ons enorm geholpen in het gebied van doordenken en verbeteren van ons project.
+
+Als een team hebben we besloten om onze planning op Github-projects te doen zodat we dit kunnen ervaren. We maakten issues voor elke probleem of een feature. Daarnaast geven we verschillende labels aan elke issue om overzicht te geven over wat high-priority en low-priority is. Op deze manier konden we een succes project afmaken.
+
 ## week 1
 * [Debriefing](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Debriefing)
 * [Leerdoelen van deze project](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki/Leerdoelen-van-deze-project)
